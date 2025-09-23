@@ -1,0 +1,2 @@
+# Autonomous-Delivery-agent-that-navigates-a-2D-grid-city-to-deliver-packages
+This repository features an Autonomous Delivery Agent that navigates a 2D grid to deliver packages. It’s a practical demonstration of pathfinding algorithms, robotics simulation, and grid-based navigation. The agent's core function is to find the most efficient path from its starting point to various destinations while avoiding obstacles. 
